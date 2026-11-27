@@ -1,0 +1,12 @@
+# data and secrets
+data/*
+!data/README.md
+.env
+*.csv
+# generated outputs
+outputs/*
+!outputs/.gitkeep
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
