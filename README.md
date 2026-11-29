@@ -32,6 +32,28 @@ flowchart LR
 | 3 | Draws a pie chart (overall match rate) and a bar chart (drugs vs diseases) | `outputs/final_match_charts.png` |
 | 4 | Draws a core node with its neighbors, relation labels, source clouds and the Google match result | `outputs/hub_*.png` |
 
+## Results
+
+Sample: 1000 random PrimeKG nodes (drugs and diseases), searched in the Google Knowledge Graph.
+
+| | Matched |
+|---|---|
+| Overall | 319 / 1000 (31.9%) |
+| Drugs | about 85% |
+| Diseases | about 8% |
+
+Google covers drugs far better than diseases.
+
+![Match charts](assets/final_match_charts.png)
+
+**Example graphs.** Each graph shows one core node, its neighbors, the relation on every arrow, the source database (clouds), and whether Google also knows the core node (box at the bottom).
+
+| Matched in Google KG | Matched in Google KG | Not found in Google KG |
+|---|---|---|
+| ![Haloperidol](assets/hub_Haloperidol.png) | ![cataract](assets/hub_cataract.png) | ![Quinidine](assets/hub_Quinidine.png) |
+
+**Note:** a match means Google returned a top result of the right type, not necessarily the identical name (for example, "cataract" matched "Cataract surgery"). Exact name checking is a possible improvement.
+
 ## Setup
 
 ```bash
