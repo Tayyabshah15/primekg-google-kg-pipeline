@@ -6,7 +6,7 @@ Build a medical knowledge graph from [PrimeKG](https://github.com/mims-harvard/P
 
 An AI male voice presents the whole project slide by slide, with live subtitles.
 
-- **Live demo:** `https://Tayyabshah15.github.io/primekg-google-kg-pipeline/` (enable GitHub Pages, see below)
+- **Live demo:** -[Open the talking presentation](https://tayyabshah15.github.io/primekg-google-kg-pipeline/) (enable GitHub Pages, see below)
 - **Video:** add your recorded video link here
 - **Script:** [docs/narration_script.md](docs/narration_script.md)
 
