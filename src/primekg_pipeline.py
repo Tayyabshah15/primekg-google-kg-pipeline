@@ -1,7 +1,7 @@
 # ============================================================
 # PrimeKG + Google KG PIPELINE  (Step 1 -> Step 4)
-# 1) Knowledge Graph banao  2) Google KG matching
-# 3) Match charts           4) Stylish hub-and-spoke graph
+# 1) Knowledge Graph   2) Google KG matching
+# 3) Match charts           4)  graph
 # ============================================================
 import os, json, math, random, time, textwrap
 import requests
@@ -15,6 +15,38 @@ IN_COLAB = os.path.exists("/content")
 DATA_DIR = os.environ.get("DATA_DIR", "/content" if IN_COLAB else "data")        # nodes.csv, edges.csv
 OUT_DIR = os.environ.get("OUT_DIR", "/content" if IN_COLAB else "outputs")        # results, charts, graphs
 os.makedirs(OUT_DIR, exist_ok=True)
+
+# PrimeKG files on Harvard Dataverse (https://doi.org/10.7910/DVN/IXA7BM)
+PRIMEKG_URLS = {
+    "nodes.tab": "https://dataverse.harvard.edu/api/access/datafile/6180617",   # ~9 MB
+    "edges.csv": "https://dataverse.harvard.edu/api/access/datafile/6180616",   # ~390 MB
+}
+
+def ensure_data():
+    """Download PrimeKG automatically if nodes/edges files are missing from DATA_DIR."""
+    os.makedirs(DATA_DIR, exist_ok=True)
+    todo = {}
+    if not any(os.path.exists(os.path.join(DATA_DIR, f)) for f in ("nodes.csv", "nodes.tab")):
+        todo["nodes.tab"] = PRIMEKG_URLS["nodes.tab"]
+    if not os.path.exists(os.path.join(DATA_DIR, "edges.csv")):
+        todo["edges.csv"] = PRIMEKG_URLS["edges.csv"]
+    for name, url in todo.items():
+        dest = os.path.join(DATA_DIR, name)
+        print(f"⬇️ Downloading {name} from Harvard Dataverse (first run only)...")
+        with requests.get(url, stream=True, timeout=60) as r:
+            r.raise_for_status()
+            with open(dest + ".part", "wb") as f:
+                for chunk in r.iter_content(1 << 20):
+                    f.write(chunk)
+        os.replace(dest + ".part", dest)
+
+def read_nodes():
+    """Read nodes.csv or nodes.tab; the separator is detected automatically."""
+    path = next(os.path.join(DATA_DIR, f) for f in ("nodes.csv", "nodes.tab")
+                if os.path.exists(os.path.join(DATA_DIR, f)))
+    with open(path, encoding="utf-8") as f:
+        sep = "\t" if "\t" in f.readline() else ","
+    return pd.read_csv(path, sep=sep)
 API_KEY = os.environ.get("GOOGLE_API_KEY", "")   # never hard-code your key; set it as an environment variable
 SAMPLE_SIZE = 1000
 RESULTS_FILE = os.path.join(OUT_DIR, "google_match_results.json")
@@ -23,7 +55,8 @@ RESULTS_FILE = os.path.join(OUT_DIR, "google_match_results.json")
 # STEP 1: KNOWLEDGE GRAPH BUILDER
 # ============================================================
 print("📂 Dataset load ho raha hai...")
-nodes_df = pd.read_csv(os.path.join(DATA_DIR, "nodes.csv"))
+ensure_data()
+nodes_df = read_nodes()
 edges_df = pd.read_csv(os.path.join(DATA_DIR, "edges.csv"),
                        usecols=["x_index", "y_index", "relation", "display_relation"])
 print(f"✅ Total Nodes: {len(nodes_df):,}")
@@ -47,6 +80,12 @@ del edges_df
 # ============================================================
 # STEP 2: GOOGLE KNOWLEDGE GRAPH MATCHING
 # ============================================================
+try:
+    _HERE = os.path.dirname(os.path.abspath(__file__))
+except NameError:                       # running inside a notebook cell
+    _HERE = os.getcwd()
+PRECOMPUTED = [os.path.join(d, "results", "google_match_results.json")
+               for d in (os.getcwd(), os.path.dirname(_HERE))]
 URL = "https://kgsearch.googleapis.com/v1/entities:search"
 
 def search_google_kg(query, node_type):
@@ -69,6 +108,10 @@ def search_google_kg(query, node_type):
 if os.path.exists(RESULTS_FILE):
     print(f"\n♻️ Existing Google results found, skipping re-matching: {RESULTS_FILE}")
     results = json.load(open(RESULTS_FILE))
+elif any(os.path.exists(c) for c in PRECOMPUTED):
+    ready = next(c for c in PRECOMPUTED if os.path.exists(c))
+    print(f"\n✅ Using ready Google match results from the repository: {ready}")
+    results = json.load(open(ready))
 elif not API_KEY:
     print("\n⚠️ GOOGLE_API_KEY not set: skipping Google matching (graph visuals are still created)")
     results = []
@@ -127,7 +170,7 @@ if results:
     print("✅ Chart Saved:", chart_path)
 
 # ============================================================
-# STEP 4: STYLISH HUB-AND-SPOKE VISUALIZATION
+# STEP 4:  VISUALIZATION
 # ============================================================
 gmatch = {r["primekg_name"]: r for r in results}
 name_to_id = {d.get("name"): n for n, d in kg.nodes(data=True)}
