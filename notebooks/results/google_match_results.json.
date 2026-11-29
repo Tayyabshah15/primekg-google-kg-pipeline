@@ -1,0 +1,6297 @@
+[
+  {
+    "primekg_name": "undifferentiated high grade pleomorphic sarcoma of bone",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "13-deoxydoxorubicin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "13-deoxydoxorubicin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Droxidopa",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Droxidopa",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "congenital heart disease radio ulnar synostosis intellectual disability",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "keratoconus",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Corneal hydrops",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "acromesomelic dysplasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Phthalylsulfathiazole",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Phthalylsulfathiazole",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "P54",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "ALK+ histiocytosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Actelion-1",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "infectious myxomatosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cleft lower lip cleft lateral canthi chorioretinal",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "X-linked congenital stationary night blindness",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "LI-301",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "endemic typhus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "gangliocytoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Letermovir",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Letermovir",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Pimozide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Pimozide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "(2Z)-2-cyano-N-(2,2'-dichlorobiphenyl-4-yl)-3-hydroxybut-2-enamide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "(2Z)-2-cyano-N-(2,2'-dichlorobiphenyl-4-yl)-3-hydroxybut-2-enamide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Abrilumab",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Abrilumab",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Cephalosporin C",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Cephalosporin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "childhood kidney neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "elastoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Phenylephrine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Phenylephrine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "uniparental disomy of chromosome X",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Piperonyl butoxide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Piperonyl butoxide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "phalangeal microgeodic syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "adenosquamous prostate carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "choroideremia-hypopituitarism",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "multiple sclerosis variant",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "HSD10 disease, neonatal-infantile",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Lanatoside C",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Lanatoside C",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "childhood electroclinical syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "intestinal impaction",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hypertrophic neuropathy and cataract",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Meclizine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Meclizine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "zoster sine herpete",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Dioxo(sulfanyl)molybdenum",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "Plasmodium falciparum fever episodes quantitative trait locus 1",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "attenuated Ch\u00e9diak-Higashi syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "neurodevelopmental disorder with cerebellar hypoplasia and spasticity",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "dermal Ridges, patternless",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "3-thiaoctanoyl-CoA",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "3-thiaoctanoyl-CoA",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Figitumumab",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Figitumumab",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "AP-4 deficiency syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "complement component 3 deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "1-Acetyl-4-(4-{4-[(2-Ethoxyphenyl)Thio]-3-Nitrophenyl}Pyridin-2-Yl)Piperazine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "1-acetyl-4-(4-{4-[(2-ethoxyphenyl)thio]-3-nitrophenyl}pyridin-2-yl)piperazine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "3-(2-aminoquinazolin-6-yl)-1-(3,3-dimethylindolin-6-yl)-4-methylpyridin-2(1H)-one",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "3-(2-aminoquinazolin-6-yl)-1-(3,3-dimethylindolin-6-yl)-4-methylpyridin-2(1H)-one",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Tay-Sachs disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "(4aS,6R,8aS)-11-[8-(1,3-Dioxo-1,3-dihydro-2H-isoindol-2-yl)octyl]-6-hydroxy-3-methoxy-5,6,9,10-tetrahydro-4aH-[1]benzofuro[3a,3,2-ef][2]benzazepin-11-ium",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "cervical ribs, Sprengel anomaly, anal atresia, and urethral obstruction",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "muscular dystrophy-dystroglycanopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "obsolete rare germ cell tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "structural brain anomalies with impaired intellectual development and craniosynostosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Megestrol acetate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Megestrol acetate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "carcinoma, Brown-Pearce",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "male reproductive organ cancer",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Male reproductive system",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "partial deletion of the short arm of chromosome 4",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Plerixafor",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Plerixafor",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "congenital intrinsic factor deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Bicine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Bicine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "immune dysregulation-inflammatory bowel disease-arthritis-recurrent infections syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital microcephaly - severe encephalopathy - progressive cerebral atrophy syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ulceration of vulva",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "autotopagnosia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "megalencephaly-capillary malformation-polymicrogyria syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "vagus nerve neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Difenoxin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Difenoxin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "phacoanaphylactic uveitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Cinitapride",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Cinitapride",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Barbital",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Barbital",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "anal gland adenocarcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Potassium triiodide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "potassium triiodide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "cleft larynx, posterior",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "3-[5-(2-nitropent-1-en-1-yl)furan-2-yl]benzoic acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "3-[5-(2-nitropent-1-en-1-yl)furan-2-yl]benzoic acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Misonidazole",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Misonidazole",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Piclamilast",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Piclamilast",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "symphalangism of toes",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "methylmalonic acidemia due to methylmalonyl-CoA epimerase deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "bone neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "small intestine leiomyoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "arthrogryposis multiplex congenita 4, neurogenic, with agenesis of the corpus callosum",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "4-AMINO-N-[(2-SULFANYLETHYL)CARBAMOYL]BENZENESULFONAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "4-AMINO-N-[(2-SULFANYLETHYL)CARBAMOYL]BENZENESULFONAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "steatocystoma multiplex-natal teeth syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "growth and developmental delay-hypotonia-vision impairment-lactic acidosis syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Varicella Zoster Vaccine (Live/attenuated)",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "neonatal candidiasis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "chromosome 6q11-q14 deletion syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "indeterminate dendritic cell tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "small intestinal Burkitt lymphoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "urethra clear cell adenocarcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "(5Z)-7-{(1R,4S,5R,6R)-6-[(1E)-1-Octen-1-yl]-2,3-diazabicyclo[2.2.1]hept-2-en-5-yl}-5-heptenoic acid",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "amnionitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "seminal vesicle adenocarcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Mirococept",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "polyposis",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Adenomatous polyposis coli",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "upper tract urothelial carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Eiken syndrome",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Eiken syndrome",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "N'-(5-CHLORO-1,3-BENZODIOXOL-4-YL)-N-(3,4,5- TRIMETHOXYPHENYL)PYRIMIDINE-2,4-DIAMINE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N'-(5-CHLORO-1,3-BENZODIOXOL-4-YL)-N-(3,4,5- TRIMETHOXYPHENYL)PYRIMIDINE-2,4-DIAMINE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "corneal edema",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital laryngomalacia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ethylmalonic encephalopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "signet ring cell breast carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pericoronitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "paraneoplastic limbic encephalitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Melitracen",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Melitracen",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Warthin tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "megalencephalic leukoencephalopathy with cysts",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Ezogabine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Retigabine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Tacalcitol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Tacalcitol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Cloprednol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Cloprednol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "PHACE syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "COFS syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "nocturnal enuresis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Conestat alfa",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "conestat alfa",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "9-(N-methyl-L-isoleucine)-cyclosporin A",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "NIM811",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "secondary interstitial lung disease specific to childhood associated with a systemic vasculitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "undifferentiated carcinoma of esophagus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "tall stature-scoliosis-macrodactyly of the great toes syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Clofibride",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Clofibride",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "oncocytic breast carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "childhood astrocytic tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Charlie M syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "morpheaform basal cell carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pleural disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "(2R,3R,4S,5R)-2-acetamido-3,4-dihydroxy-5-hydroxymethyl-piperidine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "(2R,3R,4S,5R)-2-acetamido-3,4-dihydroxy-5-hydroxymethyl-piperidine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "infantile-onset autosomal recessive nonprogressive cerebellar ataxia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "5-(DIMETHYLAMINO)-2-NAPHTHALENESULFONIC ACID",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "5-(DIMETHYLAMINO)-2-NAPHTHALENESULFONIC ACID",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "progeroid and marfanoid aspect-lipodystrophy syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "esophageal atresia coloboma talipes",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "partial deletion of chromosome 2",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "sterol biosynthesis disorder",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "spastic ataxia 8, autosomal recessive, with hypomyelinating leukodystrophy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Ho-Kaufman-McAlister syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pityriasis versicolor",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Malassezia furfur",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "ulnar hemimelia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "atrioventricular block",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "toxic epidermal necrolysis",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Toxic Epidermal Necrolysis",
+    "google_types": [
+      "Thing",
+      "MusicRecording"
+    ]
+  },
+  {
+    "primekg_name": "cholestasis with gallstone, ataxia, and visual disturbance",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Vesencumab",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "4-Methyl-5-[(2Z)-2-{[4-(4-morpholinyl)phenyl]imino}-2,5-dihydro-4-pyrimidinyl]-1,3-thiazol-2-amine",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "cystic kidney disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "villous adenoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "(5R)-2-[(2-Fluorophenyl)amino]-5-isopropyl-1,3-thiazol-4(5H)-one",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "neuroaxonal dystrophy renal tubular acidosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Rimonabant",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Rimonabant",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "3-(2,6-difluorophenyl)-2-(methylthio)quinazolin-4(3H)-one",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "3-(2,6-difluorophenyl)-2-(methylthio)quinazolin-4(3H)-one",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "NU1025",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "NU1025",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "histoplasmosis meningitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "FR236913",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "FR236913",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "disseminated peritoneal leiomyomatosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cholangiocarcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "paucibacillary leprosy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "4-Iodobenzo[B]Thiophene-2-Carboxamidine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "4-Iodobenzo[B]Thiophene-2-Carboxamidine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "abetalipoproteinemia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "blepharophimosis - intellectual disability syndrome, Verloes type",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ancylostomiasis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lesion of sciatic nerve",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "inherited renal cancer-predisposing syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "peroxisome biogenesis disorder",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "inborn disorder of porphyrin metabolism",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Fospropofol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Fospropofol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "colorectal serrated adenocarcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "HTRA1-related autosomal dominant cerebral small vessel disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "1-CHLORO-6-(4-HYDROXYPHENYL)-2-NAPHTHOL",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "1-CHLORO-6-(4-HYDROXYPHENYL)-2-NAPHTHOL",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "lobular breast carcinoma in situ",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "steroid metabolism disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "epidermitis, exudative, of swine",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "brain-lung-thyroid syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "urethral verrucous carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pulmonary atresia-intact ventricular septum syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Inhibitor Idd 384",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Inhibitor Idd 384",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "capillary malformation-arteriovenous malformation",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "mosaic trisomy 9",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "3-(3-methoxybenzyl)-1H-pyrrolo[2,3-b]pyridine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "3-(3-methoxybenzyl)-1H-pyrrolo[2,3-b]pyridine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "uterine cervix neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Rose bengal",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "collagen type III glomerulopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hereditary neuroendocrine tumor of small intestine",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hereditary coproporphyria",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "chromophobe renal cell carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "alpha-gal syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "BOS172722",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "paronychia (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "2-({4-[4-(pyridin-4-ylmethyl)-1H-pyrazol-3-yl]phenoxy}methyl)quinoline",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "2-({4-[4-(pyridin-4-ylmethyl)-1H-pyrazol-3-yl]phenoxy}methyl)quinoline",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Bowman's membrane folds or rupture",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "colorectal cancer, susceptibility to",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "prostate embryonal rhabdomyosarcoma",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Altus Cancer Center",
+    "google_types": [
+      "Corporation",
+      "Thing",
+      "Organization"
+    ]
+  },
+  {
+    "primekg_name": "amelanotic skin melanoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Acetarsol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Acetarsol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "PEHO syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "idiopathic mast cell activation syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "AM103",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "Jervell-Lange Nielsen syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "partial deletion of the short arm of chromosome 16",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Prednisolone",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Prednisolone",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "cerebrospinal fluid rhinorrhea",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hypotonia, ataxia, and delayed development syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "retinal edema",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Dabigatran etexilate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Dabigatran",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Ranirestat",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Ranirestat",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "PERCHING syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital merosin-deficient muscular dystrophy 1A",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "(S)-2-Amino-3-(6h-Selenolo[2,3-B]-Pyrrol-4-Yl)-Propionic Acid",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "Thrombin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Prothrombin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Malonaldehyde",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "glycerol metabolism disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Tenecteplase",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Tenecteplase",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Vintafolide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Vintafolide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "neoplasm of aortic body",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "functional colonic disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "N-(TERT-BUTYL)-3,5-DIMETHYL-N'-[(5-METHYL-2,3-DIHYDRO-1,4-BENZODIOXIN-6-YL)CARBONYL]BENZOHYDRAZIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-(TERT-BUTYL)-3,5-DIMETHYL-N'-[(5-METHYL-2,3-DIHYDRO-1,4-BENZODIOXIN-6-YL)CARBONYL]BENZOHYDRAZIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "epithelioid cell nevus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "muscular lipidosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Azoxystrobin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Azoxystrobin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Rubitecan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Rubitecan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "esophageal tuberculosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "peritoneal neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "GLUT1 deficiency syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "LJP 1082",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "LJP 1082",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "febrile seizures, familial",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "joint formation defects",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "inflammatory and toxic neuropathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Hodgkins lymphoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Adenovirus type 7 vaccine live",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "mitochondrial complex deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Schlegelberger-Grote syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "benign basal cell neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "enolase, sperm specific",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Amenamevir",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Amenamevir",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "sporadic hyperekplexia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hereditary thermosensitive neuropathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "craniosynostosis-hydrocephalus-Arnold-Chiari malformation type I-radioulnar synostosis syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "null-cell leukemia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "chromosome 17q12 deletion syndrome",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Triangular face",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "corneal ulcer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "tick infestation",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Tick Infestation",
+    "google_types": [
+      "Thing",
+      "MusicRecording"
+    ]
+  },
+  {
+    "primekg_name": "oropharynx squamous cell carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "PD-0325901",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "autosomal recessive multiple pterygium syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Vinylbital",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Vinylbital",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "N-cyclooctylglycyl-N-(4-carbamimidoylbenzyl)-L-prolinamide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-cyclooctylglycyl-N-(4-carbamimidoylbenzyl)-L-prolinamide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "aplasia cutis congenita-intestinal lymphangiectasia syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Mefloquine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Mefloquine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "diabetic polyneuropathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "T+ B+ severe combined immunodeficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Magnesium ascorbate",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "intraoperative floppy iris syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Quinoline Yellow WS",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Quinoline Yellow WS",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Clofazimine",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "HZT-501",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Ibuprofen/famotidine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "annular atrophic lichen planus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "occlusion of tributary of retinal vein",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ETHYL 4-[(4-CHLOROPYRIDIN-2-YL)AMINO]PIPERIDINE-1-CARBOXYLATE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "ETHYL 4-[(4-CHLOROPYRIDIN-2-YL)AMINO]PIPERIDINE-1-CARBOXYLATE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Enibomal",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Narcobarbital",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Dinoprostone",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Prostaglandin E2",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Dexamethasone isonicotinate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Dexamethasone isonicotinate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "chronic myelogenous leukemia, BCR-ABL1 positive",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Imatinib",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Elinogrel",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Elinogrel",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "inherited odontologic disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Uprifosbuvir",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Uprifosbuvir",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "congenital osteogenesis imperfecta-microcephaly-cataracts syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "tonsillar fossa cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cervical squamous cell carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Carfentanil, C-11",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "P5CS deficiency",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "ALDH18A1",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "N-(3-TERT-BUTYL-1H-PYRAZOL-5-YL)-N'-{4-CHLORO-3-[(PYRIDIN-3-YLOXY)METHYL]PHENYL}UREA",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-(3-TERT-BUTYL-1H-PYRAZOL-5-YL)-N'-{4-CHLORO-3-[(PYRIDIN-3-YLOXY)METHYL]PHENYL}UREA",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "congenital ectropion uveae",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lymphangiosarcoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "bacterial arthritis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "renal artery disease",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "The Cardiac Catheterization Handbook",
+    "google_types": [
+      "Thing",
+      "Book"
+    ]
+  },
+  {
+    "primekg_name": "arthrogryposis, distal,",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "rectum lymphoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "laryngotracheoesophageal cleft",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Ceftibuten",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Ceftibuten",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Vofopitant",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Vofopitant",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "3-Chloro-9-Ethyl-6,7,8,9,10,11-Hexahydro-7,11-Methanocycloocta[B]Quinolin-12-Amine",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "breast giant fibroadenoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "distal 7q11.23 microduplication syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "C3 glomerulonephritis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "serotonin syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital labioscrotal agenesis-cerebellar malformation-corneal dystrophy-facial dysmorphism syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "fungal meningitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "immature teratoma of vulva",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Coumarin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Coumarin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "childhood onset asthma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hereditary kidney oncocytoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "basosquamous carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Ketotifen",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Ketotifen",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Flurbiprofen Methyl Ester",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Flurbiprofen Methyl Ester",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "cranio-osteoarthropathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "inferior vena cava interruption",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lethal osteosclerotic bone dysplasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "CRx-139",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "pancytopenia due to IKZF1 mutations",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Sodium phosphate, monobasic",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "Gadoxetic acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Gadoxetic acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "constitutional hemolytic anemia due to acanthocytosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "urinary bladder neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "N-{2'-[(4-FLUOROPHENYL)AMINO]-4,4'-BIPYRIDIN-2-YL}-4-METHOXYCYCLOHEXANECARBOXAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-{2'-[(4-fluorophenyl)amino]-4,4'-bipyridin-2-yl}-4-methoxycyclohexanecarboxamide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "myoclonic epilepsy of infancy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ETHYL (1E)-2-PHENYL-N-(SULFOOXY)ETHANIMIDOTHIOATE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "ETHYL (1E)-2-PHENYL-N-(SULFOOXY)ETHANIMIDOTHIOATE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "pachygyria, microcephaly, developmental delay, and dysmorphic facies, with or without seizures",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pupil disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital corneal opacities, cornea guttata, and corectopia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "BMS-181156",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "cerebral malformation due to abnormal neuronal migration",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "major depressive disorder",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Milrinone",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Milrinone",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "6-O-benzylguanine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "O6-Benzylguanine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "bladder urachal squamous cell carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lysosomal disease with restrictive cardiomyopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Cefiderocol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Cefiderocol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Heptabarbital",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Heptabarb",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "congenital axonal neuropathy with encephalopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Vorozole",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Vorozole",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "3'-Phosphate-Adenosine-5'-Diphosphate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "3'-Phosphate-Adenosine-5'-Diphosphate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "undifferentiated pleomorphic sarcoma",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Laparoscopic Resection of an Undifferentiated Pleomorphic Splenic Sarcoma",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "malignant tumor of meninges",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "colorectal signet ring cell carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Dihexyverine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Dihexyverine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Marburg hemorrhagic fever",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Marburg Hemorrhagic Fever",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "5-(4'-AMINO-1'-ETHYL-5',8'-DIFLUORO-1'H-SPIRO[PIPERIDINE-4,2'-QUINAZOLINE]-1-YLCARBONYL)PICOLINONITRILE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "5-(4'-AMINO-1'-ETHYL-5',8'-DIFLUORO-1'H-SPIRO[PIPERIDINE-4,2'-QUINAZOLINE]-1-YLCARBONYL)PICOLINONITRILE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Fluorescin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "fluorescin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "androgen insensitivity syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "3-[({(1E)-[2-(trifluoromethyl)phenyl]methylidene}amino)oxy]propanoic acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "3-[({(1E)-[2-(trifluoromethyl)phenyl]methylidene}amino)oxy]propanoic acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Cenani-Lenz syndactyly syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "split lower lip",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lung disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ADULT syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Angelman syndrome due to a point mutation",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "laryngeal atresia, encephalocele, and limb deformities",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "skin lymphangiosarcoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "central nervous system malformation",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "asbestos-related lung carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "precocious puberty in female",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "mediastinum sarcoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "3-Phenylpropylamine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Phenylpropylamine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Novobiocin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Novobiocin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "lethal faciocardiomelic dysplasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Guanoclor",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Guanochlor",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "L-erythro-7,8-dihydrobiopterin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Dihydrobiopterin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "tinea pedis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "catamenial pneumothorax",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Bufexamac",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Bufexamac",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Weber syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "brachydactyly-syndactyly syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Inositol nicotinate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Inositol nicotinate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Velpatasvir",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Velpatasvir",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "brain injury",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Acquired brain injury",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "hidradenoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "paraurethral gland cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hyper-IgE syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "BIA",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Juventus FC",
+    "google_types": [
+      "SportsTeam",
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Amifampridine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "3,4-Diaminopyridine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "gastric ulcer (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "SSR-126517E",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "(1R,2R,3S,4R,6S)-3,4,6-Trihydroxy-5-{[(S)-hydroxy(3-hydroxy-2-oxopropoxy)phosphoryl]oxy}-1,2-cyclohexanediyl bis[dihydrogen (phosphate)]",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "Ertiprotafib",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "ertiprotafib",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "symptomatic form of muscular dystrophy of Duchenne and Becker in female carriers",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "2-butyl-1-hydroxyguanidine",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "Blastocystis infectious disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Fosbretabulin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Fosbretabulin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "dracunculiasis",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Dracunculus medinensis",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "7-BENZYL-1,3-DIMETHYL-8-PIPERAZIN-1-YL-3,7-DIHYDRO-PURINE-2,6-DIONE",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "univentricular heart",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "spondyloepimetaphyseal dysplasia with joint dislocations",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Sulfur hexafluoride",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Sulfur hexafluoride",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Dravet syndrome",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Dravet Syndrome Foundation",
+    "google_types": [
+      "Corporation",
+      "Thing",
+      "Organization"
+    ]
+  },
+  {
+    "primekg_name": "Cinoxacin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Cinoxacin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "angular cheilitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Enalaprilat",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Enalaprilat",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "relapsing fever",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Ornithodoros",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "bladder papillary urothelial carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "macroglobulinemia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "inborn serine deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "peripheral vertigo",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ichthyosis-hepatosplenomegaly-cerebellar degeneration syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pruritic urticarial papules and plaques of pregnancy",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Pruritic Urticarial Papules And Plaques Of Pregnancy",
+    "google_types": [
+      "MusicRecording",
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Flunixin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Flunixin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "gonococcal iridocyclitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "idiopathic macular telangiectasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "marfanoid habitus-autosomal recessive intellectual disability syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Distichlis spicata pollen",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "hydrops fetalis, nonimmune, with gracile bones and dysmorphic features",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "silver-Russell syndrome due to 11p15 microduplication",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Amibegron",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Amibegron",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "lung adenoid cystic carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "membranoproliferative glomerulonephritis",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Membranoproliferative Glomerulonephritis",
+    "google_types": [
+      "MusicRecording",
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "central nervous system infectious disorder",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "vitiligo, progressive, with intellectual disability and urethral duplication",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hepatitis, infectious canine",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "4-[(1S,2S,5S,9R)-5-(HYDROXYMETHYL)-8,9-DIMETHYL-3-OXABICYCLO[3.3.1]NON-7-EN-2-YL]PHENOL",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "4-[(1S,2S,5S,9R)-5-(HYDROXYMETHYL)-8,9-DIMETHYL-3-OXABICYCLO[3.3.1]NON-7-EN-2-YL]PHENOL",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Captopril",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Captopril",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "breast benign neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "axillary lipoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "inborn disorder of phenylalanin or tyrosine metabolism",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "2,3,4,5,6-Pentafluorobenzyl Alcohol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "2,3,4,5,6-Pentafluorobenzyl Alcohol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Homosalate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Homosalate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "central nervous system cystic malformation",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Batefenterol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "batefenterol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "cerebral convexity meningioma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "3-(2-CHLOROPHENYL)-1-(2-{[(1S)-2-HYDROXY-1,2-DIMETHYLPROPYL]AMINO}PYRIMIDIN-4-YL)-1-(4-METHOXYPHENYL)UREA",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "3-(2-CHLOROPHENYL)-1-(2-{[(1S)-2-HYDROXY-1,2-DIMETHYLPROPYL]AMINO}PYRIMIDIN-4-YL)-1-(4-METHOXYPHENYL)UREA",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "hypoparathyroidism-deafness-renal disease syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Isoflavone",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Isoflavones",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Ehlers-Danlos syndrome due to tenascin-X deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "BENTA disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "infantile neuronal ceroid lipofuscinosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Jaspisamide A",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Jaspisamide A",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "blepharophimosis (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "microlissencephaly",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "uterine hypoplasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "prostate cancer/brain cancer susceptibility",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hepatitis C virus, susceptibility",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "adult intracranial malignant hemangiopericytoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "disorder of pterin metabolism",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Norgestimate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Norgestimate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "puerperal pulmonary embolism",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "secondary interstitial lung disease specific to childhood associated with a systemic disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "microphthalmia with hyperopia, retinal degeneration, macrophakia, and dental anomalies",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "sphenoorbital meningioma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Spaglumic Acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "spaglumic acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Susoctocog alfa",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Susoctocog alfa",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "X-linked adrenal hypoplasia congenita",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "1-Hydroxy-2-S-glutathionyl-3-para-nitrophenoxy-propane",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "1-Hydroxy-2-S-Glutathionyl-3-Para-Nitrophenoxy-Propane",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Neramexane",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Neramexane",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "craniosynostosis arthrogryposis cleft palate",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Octanoyl-Coenzyme A",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "SCARF syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "acrocraniofacial dysostosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "vulvar lichen sclerosus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Tecemotide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Tecemotide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "neonatal scleroderma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lymphoma, non-Hodgkin, familial",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Cefminox",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Cefminox",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "lingual goiter",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pleuropneumonia",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Actinobacillus pleuropneumoniae",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "mitochondrial complex 1 deficiency, nuclear",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "subglottis cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "extragonadal germ cell tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "coronary artery disease, autosomal dominant",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Lorvotuzumab mertansine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Lorvotuzumab mertansine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "CNS-5161",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "CNS-5161",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "hyperestrogenism",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "anisocoria (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Amphotericin B",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Amphotericin B",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Ascorbic acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Vitamin C",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "myopathy, tubular aggregate",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Bis-Napthyl Beta-Ketophosphonic Acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Bis-Napthyl Beta-Ketophosphonic Acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "capillary lymphangioma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "46,XX disorder of sex development-skeletal anomalies syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Fiboflapon",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "fiboflapon",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "congenital absence of the sternocleidomastoid muscle",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ossifying fibroma (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "primary interstitial lung disease specific to childhood",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "acquired pseudoxanthoma elasticum",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "caudal appendage-deafness syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "mixed extragonadal germ cell cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Exenatide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Exenatide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Tetrodotoxin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Tetrodotoxin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "phosphatase, acid, of tissues",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "1-Ter-Butyl-3-P-Tolyl-1h-Pyrazolo[3,4-D]Pyrimidin-4-Ylamine",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "pure or complex X-linked spastic paraplegia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Lofexidine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Lofexidine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "complement factor I deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "acute myeloblastic leukemia with maturation",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "disorder of manganese transport",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Zardaverine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Zardaverine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Lyell syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "S-[(1-Hydroxy-2,2,5,5-tetramethyl-2,5-dihydro-1H-pyrrol-3-yl)methyl] methanesulfonothioate",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "Pimobendan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Pimobendan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "cortisone reductase deficiency",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Cortisone reductase deficiency",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "microcolon (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Ramelteon",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Ramelteon",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "acropectoral syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Typhoid Vaccine Live",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "maxillary sinus adenoid cystic carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "autosomal dominant intellectual disability-craniofacial anomalies-cardiac defects syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "intestinal variant cervical mucinous adenocarcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Patent Blue",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Patent Blue V",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "severe motor and intellectual disabilities-sensorineural deafness-dystonia syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "beta-thalassemia and related diseases",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hereditary gingival fibromatosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "eyelid degenerative disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "infection caused by Bifidobacterium",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "N-Alpha-(2-Naphthylsulfonyl)-N-(3-Amidino-L-Phenylalaninyl)-D-Pipecolinic Acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-Alpha-(2-Naphthylsulfonyl)-N-(3-Amidino-L-Phenylalaninyl)-D-Pipecolinic Acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "NUC-1031",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Brazil nut",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "MB-07803",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "mb-07803",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "2-[4-(3-METHYL-1H-PYRAZOL-4-YL)PHENYL]ETHANAMINE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "2-[4-(3-METHYL-1H-PYRAZOL-4-YL)PHENYL]ETHANAMINE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "ring chromosome Y",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Buserelin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Buserelin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "(4Z)-2,8:7,12:11,15:14,18:17,22-PENTAANHYDRO-4,5,6,9,10,13,19,20,21-NONADEOXY-D-ARABINO-D-ALLO-D-ALLO-DOCOSA-4,9,20-TRIENITOL",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "(4Z)-2,8:7,12:11,15:14,18:17,22-PENTAANHYDRO-4,5,6,9,10,13,19,20,21-NONADEOXY-D-ARABINO-D-ALLO-D-ALLO-DOCOSA-4,9,20-TRIENITOL",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "retinal ciliopathy due to mutation in the retinitis pigmentosa-1 gene",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Buschke-Ollendorff syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hyperphosphatasia-intellectual disability syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cancer of isthmus of fallopian tube",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "baetz-greenwalt syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "retinitis pigmentosa and erythrocytic microcytosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "combined osteogenesis imperfecta and Ehlers-Danlos syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "N-(2-AMINOETHYL)-P-CHLOROBENZAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-(2-AMINOETHYL)-P-CHLOROBENZAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "paramedian nasal cleft",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "O2-Sulfo-Glucuronic Acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "O2-Sulfo-Glucuronic Acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "NEK9-related lethal skeletal dysplasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Interferon gamma-1b",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Interferon gamma-1b",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "synovitis (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Ecopipam",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Ecopipam",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Metizoline",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Metizoline",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "yaws",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Yaws",
+    "google_types": [
+      "Thing",
+      "SoftwareApplication"
+    ]
+  },
+  {
+    "primekg_name": "Becker muscular dystrophy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "arthrogryposis, distal, with impaired proprioception and touch",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Prostalene",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "prostalene",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Prothipendyl",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Prothipendyl",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Flutamide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Flutamide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "pituitary hypoplasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Ethionamide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Ethionamide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "intellectual disability-cataracts-kyphosis syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "brachydactyly, type A1, with short stature, scoliosis, microcephaly, ptosis, hearing loss, and intellectual disability",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pyloric stenosis, infantile hypertrophic",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Piboserod",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Piboserod",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Rombo syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "chromosome 22q11.2 microduplication syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "non-keratinizing sinonasal squamous cell carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "smoldering plasma cell myeloma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "solitary bone cyst",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "breast fibrosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "partial deletion of the short arm of chromosome 11",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pancreatic hypoplasia-diabetes-congenital heart disease syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Porfiromycin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Porfiromycin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "4-S-Glutathionyl-5-pentyl-tetrahydro-furan-2-ol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "4-S-glutathionyl-5-pentyl-tetrahydro-furan-2-ol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "thyrotoxic periodic paralysis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Anthralin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Dithranol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "chronic hepatitis C virus infection",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "focal facial dermal dysplasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "5-methoxy-N,N-dimethyltryptamine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "EMDT",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "NCX 950",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "ecthyma",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Ecthyma",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Lambert-Eaton myasthenic syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "goiter, multinodular",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cheirospondyloenchondromatosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pyogenic arthritis-pyoderma gangrenosum-acne syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "intermediate uveitis (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital non-communicating hydrocephalus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "neoplastic disease or syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Ezatiostat",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "ezatiostat",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "ichthyotic keratoderma, spasticity, hypomyelination, and dysmorphic facial features",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "vascular dementia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Gimatecan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "gimatecan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "X-linked myopathy with excessive autophagy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Acetazolamide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Acetazolamide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "upper thoracic spina bifida aperta",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "myxopapillary ependymoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "6,4'-Dihydroxy-3-Methyl-3',5'-Dibromoflavone",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "6,4'-Dihydroxy-3-Methyl-3',5'-Dibromoflavone",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "hemangioma of lung",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cardiac disease with cataract",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "giant cell reparative granuloma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "eosinophilic angiocentric fibrosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "corneal dystrophy pigmentary anomaly malabsorption",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Mauriac syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "rosacea conjunctivitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Cetyl alcohol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Cetyl alcohol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Stromme syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "craniosynostosis, Herrmann-Opitz type",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Tecastemizole",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "tecastemizole",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "tamoxifen-related endometrial lesion",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "neuropathy, with paraprotein in serum, cerebrospinal fluid and urine",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "angiodysplasia of intestine",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "flood factor deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "2-DEOXY-3,4-BIS-O-[3-(4-HYDROXYPHENYL)PROPANOYL]-L-THREO-PENTARIC ACID",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "2-Deoxy-3,4-Bis-O-[3-(4-Hydroxyphenyl)propanoyl]-L-Threo-Pentaric Acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "isolated splenogonadal fusion",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "mild spondyloepiphyseal dysplasia due to COL2A1 mutation with early-onset osteoarthritis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pneumonitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "familial hypobetalipoproteinemia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "microglandular adenosis of breast",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pili torti-onychodysplasia syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "dwarfism with stiff joints and ocular abnormalities",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Opitz G/BBB syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lateral semicircular canal malformation, familial, with external and middle ear abnormalities",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "familial isolated deficiency of vitamin E",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "genetic endocrine growth disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "SR12813",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "SR12813",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Potassium citrate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Potassium",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "complete androgen insensitivity syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "chest wall parachordoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "language delay and attention deficit-hyperactivity disorder/cognitive impairment with or without cardiac arrhythmia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Newcastle disease",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Newcastle disease virus",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Marinesco-Sjogren-like syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "5beta-dihydrotestosterone",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "oropharyngeal anthrax",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "secretory apparatus of the lacrimal system anomaly",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "robinow syndrome, autosomal recessive 2",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "trisomy 13",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "arrhythmogenic right ventricular cardiomyopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Mitotane",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Mitotane",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "complement component 4b deficiency",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Complement component 4B",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "brachymesomelia-renal syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Phosmet",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Phosmet",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "obsolete rare cutaneous lupus erythematosus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "schizoaffective disorder",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Schizoaffective Disorder",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "congenital mesoblastic nephroma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "breast capillary hemangioma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lactose intolerance",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "heart neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "non-small cell lung carcinoma (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "bronchial neoplasm (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital rubella",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Alcuronium",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "alcuronium",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Epstein-Barr virus-associated mesenchymal tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hydrocephalus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "chromosome 12p deletion",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "[1-(4-Fluorobenzyl)Cyclobutyl]Methyl (1s)-1-[Oxo(1h-Pyrazol-5-Ylamino)Acetyl]Pentylcarbamate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "[1-(4-Fluorobenzyl)Cyclobutyl]Methyl (1s)-1-[Oxo(1h-Pyrazol-5-Ylamino)Acetyl]Pentylcarbamate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "lung combined large cell neuroendocrine carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Methocarbamol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Methocarbamol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "preimplantation embryonic lethality",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Bartonellaceae infectious disease",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Bartonella",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "malignant type A thymoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "female breast lower-outer quadrant cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "agraphia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "absent radius-anogenital anomalies syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "AZD-7325",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "AXS-17",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "tuberculosis, avian",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Binetrakin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Pineapple/Lenograstim/Centella asiatica/Interferon gamma-1b/Canakinumab/Aldesleukin/Binetrakin/Interleukin-6/Sus scrofa small intestine mucosa lymph follicle/Sus scrofa bone marrow/Cranberry/Sus scrofa thymus homeopathic preparation",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Rotavirus infection",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "dermatoleukodystrophy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Mephenoxalone",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Mephenoxalone",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Obiltoxaximab",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Obiltoxaximab",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "D-tartaric acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "D-tartaric acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Echinacoside",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Echinacoside",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Patupilone",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "patupilone",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "taurodontia-absent teeth-sparse hair syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pineal gland cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "athetoid cerebral palsy",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "A differential approach to speech training for children with athetoid and spastic types of cerebral palsy",
+    "google_types": [
+      "Book",
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "dimethyl (1R,4S)-5,6-bis(4-hydroxyphenyl)-7-oxabicyclo[2.2.1]hepta-2,5-diene-2,3-dicarboxylate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "dimethyl (1R,4S)-5,6-bis(4-hydroxyphenyl)-7-oxabicyclo[2.2.1]hepta-2,5-diene-2,3-dicarboxylate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "autoimmune disease of peripheral nervous system",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "snakebite envenomation",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "exophthalmic ophthalmoplegia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "immune dysregulation with inflammatory bowel disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Mequinol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Mequinol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "urachal sinus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hemifacial myohyperplasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "polymicrogyria with optic nerve hypoplasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "extragonadal non-dysgerminomatous germ cell tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "desmoplastic small round cell tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "phocomelia-ectrodactyly-deafness-sinus arrhythmia syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "2-MERCAPTO-N-[1,2,3,10-TETRAMETHOXY-9-OXO-5,6,7,9-TETRAHYDRO-BENZO[A]HEPTALEN-7-YL]ACETAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "2-MERCAPTO-N-[1,2,3,10-TETRAMETHOXY-9-OXO-5,6,7,9-TETRAHYDRO-BENZO[A]HEPTALEN-7-YL]ACETAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "synchronous multifocal osteogenic sarcoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "malignant lymphatic vessel tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Hydroxyzine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Hydroxyzine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "infectious bovine rhinotracheitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "V1003",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "self-healing collodion baby",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Zolbetuximab",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Zolbetuximab",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "N-{[4-(but-2-yn-1-yloxy)phenyl]sulfonyl}-5-methyl-D-tryptophan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-{[4-(but-2-yn-1-yloxy)phenyl]sulfonyl}-5-methyl-D-tryptophan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "arthropathy, erosive",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "gastric squamous cell carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "allergic otitis media",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Tocofersolan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Tocofersolan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "partial duplication of the long arm of chromosome 13",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "autosomal dominant osteosclerosis, Worth type",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Adenosine 3',5'-diphosphate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Adenosine 3',5'-bisphosphate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "colorectal medullary carcinoma",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "RET inhibitor",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "liposomal prostaglandin E1",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "heart cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "intestinal volvulus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "partial deletion of the long arm of chromosome 11",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "superficial pemphigus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "dermatophytosis of scalp or beard",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "neural tube defects, X-linked",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "esophagitis (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "idiopathic central precocious puberty",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "X-linked acrogigantism due to a point mutation",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cutaneous granular cell tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "juvenile sialidosis type 2",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cardioectodermal syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "tinea corporis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "7-[(3-CHLOROBENZYL)OXY]-4-[(METHYLAMINO)METHYL]-2H-CHROMEN-2-ONE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "7-[(3-CHLOROBENZYL)OXY]-4-[(METHYLAMINO)METHYL]-2H-CHROMEN-2-ONE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "diomedi bernardi placidi syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "nervous system disorder",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Nervous System Disorder",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "vascular disease",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Vascular Disease",
+    "google_types": [
+      "Thing",
+      "Book"
+    ]
+  },
+  {
+    "primekg_name": "CK syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "coronaviral enteritis of turkeys",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ectodermal dysplasia 14, hair/tooth type with or without hypohidrosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "breast pericanalicular fibroadenoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "gnathodiaphyseal dysplasia",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Anoctamin-5",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "acrodermatitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "extragonadal teratoma",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Extragonadal teratomas",
+    "google_types": [
+      "Book",
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "tracheal lymphoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Budipine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Budipine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Atkin-Flaitz syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hypophosphatemia (disease)",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Dipyridamole",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Dipyridamole",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "atypical Meigs syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Paramolar tubercle of bolk",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Guadecitabine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "guadecitabine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "congenital lipoid adrenal hyperplasia due to STAR deficency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "TMEM165-CDG",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "familial progressive retinal dystrophy-iris coloboma-congenital cataract syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "factor X deficiency",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Factor IX",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "6-CHLORO-N-{(3S)-1-[(1S)-1-METHYL-2-(4-MORPHOLINYL)-2-OXO ETHYL]-2-OXO-3-PYRROLIDINYL}-2-NAPHTHALENESULFONAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "6-CHLORO-N-{(3S)-1-[(1S)-1-METHYL-2-(4-MORPHOLINYL)-2-OXO ETHYL]-2-OXO-3-PYRROLIDINYL}-2-NAPHTHALENESULFONAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "4-(6-CYCLOHEXYLMETHOXY-9H-PURIN-2-YLAMINO)--BENZAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "4-(6-CYCLOHEXYLMETHOXY-9H-PURIN-2-YLAMINO)--BENZAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "[4-(1,3,2-Dioxaborolan-2-Yloxy)Methyl]Benzamidine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "[4-(1,3,2-Dioxaborolan-2-Yloxy)Methyl]Benzamidine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Maduramicin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Maduramicin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "early-onset Lafora body disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "tumor suppressor gene on chromosome 11",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "p53",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Carba-nicotinamide-adenine-dinucleotide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "carba-nicotinamide-adenine-dinucleotide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "primary megaureter, adult-onset form",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Pipenzolate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "pipenzolate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "1-[2-AMINO-2-CYCLOHEXYL-ACETYL]-PYRROLIDINE-3-CARBOXYLIC ACID 5-CHLORO-2-(2-ETHYLCARBAMOYL-ETHOXY)-BENZYLAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "1-[2-AMINO-2-CYCLOHEXYL-ACETYL]-PYRROLIDINE-3-CARBOXYLIC ACID 5-CHLORO-2-(2-ETHYLCARBAMOYL-ETHOXY)-BENZYLAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "hypomyelination-hypogonadotropic hypogonadism-hypodontia syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "isolated plagiocephaly",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "familial angiolipomatosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "autosomal recessive distal myopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "benign glioma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "indolent systemic mastocytosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Enrasentan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "enrasentan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Iodixanol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Iodixanol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "infantile Refsum disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "atresia of small intestine",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "alcohol withdrawal delirium",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "clavicular hypoplasia, zygomatic arch hypoplasia, and micrognathia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Potassium gluconate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Potassium gluconate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "ovarian sertoli-stromal cell tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "MALT lymphoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "vulvar squamous neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Nafcillin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Nafcillin",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "autosomal dominant Ehlers-Danlos syndrome, vascular type",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "terminal osseous dysplasia-pigmentary defects syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "immune dysregulation-inflammatory bowel disease-arthritis-recurrent infections-lymphopenia syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "progeroid syndrome, Petty type",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "progressive multifocal leukoencephalopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital disorder of glycosylation with hepatic involvement",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Koone-Rizzo-Elias syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "aquagenic pruritus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "partial duplication of the short arm of chromosome X",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "submucosal cleft palate",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Paclitaxel poliglumex",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "extraskeletal Ewing sarcoma/peripheral primitive neuroectodermal tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Naratuximab emtansine",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "mesangial sclerosis, diffuse renal, with ocular abnormalities",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital membranous nephropathy due to maternal anti-neutral endopeptidase alloimmunization",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Midazolam",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Midazolam",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "omphalocele syndrome, Shprintzen-Goldberg type",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "conductive deafness-malformed external ear syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "leukoplakia of vagina",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "AIDS-related primary central nervous system lymphoma",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Phase II Trial of Sequential Chemotherapy and Radiotherapy for AIDS- Related Primary Central Nervous System Lymphoma",
+    "google_types": [
+      "Event",
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Robinow syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Chudley-Lowry-Hoar syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "4-(4-STYRYL-PHENYLCARBAMOYL)-BUTYRIC ACID",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "4-(4-STYRYL-PHENYLCARBAMOYL)-BUTYRIC ACID",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "retroperitoneal cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "5-Iodouracil",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "5-iodouracil",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "microinvasive gastric cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Tedizolid phosphate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "tedizolid phosphate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Takayasu arteritis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "alcoholic hepatitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "bilirubin metabolism disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "retina lymphoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Almotriptan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Almotriptan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "2-Aminothiazoline",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "(+)-2-aminothiazoline-4-carboxylic acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "gynatresia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pseudoxanthoma elasticum-like skin manifestations with retinitis pigmentosa",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "4-[(6-Amino-4-Pyrimidinyl)Amino]Benzenesulfonamide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "4-[(6-Amino-4-Pyrimidinyl)Amino]Benzenesulfonamide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "sensory system cancer",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Sensory nervous system",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Hexatantalum Dodecabromide",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "Ribociclib",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Ribociclib",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "lower motor neuron syndrome with late-adult onset",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "actinic prurigo",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "microcephaly, epilepsy, and diabetes syndrome 1",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Vibrio cholerae CVD 103-HgR strain live antigen",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "eye disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "microcephaly-capillary malformation syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "angioma serpiginosum, autosomal dominant",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hip region disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "autosomal dominant auditory neuropathy 1",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "venereal tumors, veterinary",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "connective tissue disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "renal tubular acidosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Epicaptopril",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "epicaptopril",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "borderline glaucoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Pyridoxine phosphate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "pyridoxine phosphate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "pityriasis capitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "mitochondrial non-syndromic sensorineural deafness",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Terodiline",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Terodiline",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "medullary cystic kidney disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Mesterolone",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Mesterolone",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "comedocarcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "GW-590735",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "gw-590735",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "ovarian clear cell cystadenofibroma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Insulin aspart",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Insulin aspart",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "linear hypopigmentation and craniofacial asymmetry with acral, ocular and brain anomalies",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Boceprevir",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Boceprevir",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Cole-Carpenter syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Dehydrocholic acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Dehydrocholic acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Zinc",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "exhibitionism",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Kelatorphan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Kelatorphan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Phleum pratense pollen",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "BENZYL N-({(2S,3S)-3-[(PROPYLAMINO)CARBONYL]OXIRAN-2-YL}CARBONYL)-L-ISOLEUCYL-L-PROLINATE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "BENZYL N-({(2S,3S)-3-[(PROPYLAMINO)CARBONYL]OXIRAN-2-YL}CARBONYL)-L-ISOLEUCYL-L-PROLINATE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "pulmonary valve disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "bestiality",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Dog Lay Afternoon",
+    "google_types": [
+      "Movie",
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "ERB-196",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "ERB-196",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Bell's palsy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Quinaprilat",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Quinaprilat",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "cardiovascular cancer",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Cardiology",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "cloverleaf skull-asphyxiating thoracic dysplasia syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "treacher collins syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "urticaria, aquagenic",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "1-(9-ethyl-9H-carbazol-3-yl)-N-methylmethanamine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "1-(9-ethyl-9H-carbazol-3-yl)-N-methylmethanamine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "coronary restenosis",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "The Cardiac Catheterization Handbook",
+    "google_types": [
+      "Thing",
+      "Book"
+    ]
+  },
+  {
+    "primekg_name": "atopic dermatitis",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "SCORAD",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "levator syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "urachal diverticulum",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Cambinol",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "familial isolated hypoparathyroidism",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cervical adenosarcoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Trimethaphan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Trimethaphan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "myoclonus and ataxia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "central nervous system mesenchymal non-meningothelial tumor",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ocular onchocerciasis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Pilarowski-Bjornsson syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "maculopapular cutaneous mastocytosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "46,XX disorder of sex development induced by endogenous maternal-derived androgen",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Acipimox",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Acipimox",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Isatoribine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "isatoribine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "adult-onset citrullinemia type I",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lipoprotein, variant of beta",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Blessig's cysts",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "predisposition to invasive fungal disease due to CARD9 deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Trastuzumab",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Trastuzumab deruxtecan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "metaphyseal undermodeling, spondylar dysplasia, and overgrowth",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lessel-kubisch syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "tracheal adenoid cystic carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "corpus luteum cyst",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Corpus Luteum Cyst",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "N-(5-{3,4-difluoro-2-[(2-fluoro-4-iodophenyl)amino]phenyl}-1,3,4-oxadiazol-2-yl)ethane-1,2-diamine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-(5-{3,4-difluoro-2-[(2-fluoro-4-iodophenyl)amino]phenyl}-1,3,4-oxadiazol-2-yl)ethane-1,2-diamine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "echinococcus granulosus infectious disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Avasimibe",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Avasimibe",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "peroneal nerve, accessory deep",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Accessory deep peroneal nerve",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "congenital myopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "interstitial cystitis",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Interstitial Cystitis Network",
+    "google_types": [
+      "Corporation",
+      "Thing",
+      "Organization"
+    ]
+  },
+  {
+    "primekg_name": "osteosarcoma arising in bone Paget disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "amyotrophic lateral sclerosis-parkinsonism-dementia complex",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Somatotropin",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Growth hormone",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "ovarian embryonal carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lung leiomyosarcoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "alopecia-intellectual disability syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Artesunate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Artesunate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "primary microcephaly-mild intellectual disability-young-onset diabetes syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "brain astrocytoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "1-METHYL-3-PHENYL-1H-PYRAZOL-5-YLSULFAMIC ACID",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "1-METHYL-3-PHENYL-1H-PYRAZOL-5-YLSULFAMIC ACID",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "morning glory syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "lipoyl transferase 1 deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Behcet syndrome arthropathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "infectious anterior uveitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "sickle cell-hemoglobin d disease syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "2-(3'-Methoxyphenyl) Benzimidazole-4-Carboxamide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "2-(3'-Methoxyphenyl) Benzimidazole-4-Carboxamide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "cystic echinococcosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "(TERT-BUTYLOXYCARBONYL)-ALANYL-AMINO ETHYL-FORMAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "(TERT-BUTYLOXYCARBONYL)-ALANYL-AMINO ETHYL-FORMAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "pyonephrosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "neonatal jaundice",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "vulvar liposarcoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "deafness-epiphyseal dysplasia-short stature syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Kunjin virus infectous disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "chondrodysplasia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "gallbladder adenocarcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "inherited thyroid metabolism disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital hydrocephalus",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "papilloma of eyelid",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "meningococcemia",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Meningococcal vaccine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "complement component 7 deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ablepharon macrostomia syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "benign familial neonatal-infantile seizures",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Xylometazoline",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Xylometazoline",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "microcephaly-micromelia syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ameloblastoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cataract",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Cataract surgery",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "benign mesonephroma",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Clear-cell carcinoma",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "gynecomastia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "congenital anomaly of vena cava",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hemifacial microsomia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "chronic intestinal vascular insufficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "susceptibility to Yao syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Haloperidol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Haloperidol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "choriocarcinoma of the central nervous system",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "membranoproliferative glomerulonephritis, X-linked",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "[4-(5-naphthalen-2-yl-1H-pyrrolo[2,3-b]pyridin-3-yl)phenyl]acetic acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "[4-(5-naphthalen-2-yl-1H-pyrrolo[2,3-b]pyridin-3-yl)phenyl]acetic acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "clear cell meningioma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Colestipol",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Colestipol",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "asthma, short stature, and elevated IgA",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Miyoshi muscular dystrophy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "brachydactyly-preaxial hallux varus syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "familial hyperprolactinemia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "baylisascariasis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "isolated congenital syngnathia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "wormian bone-multiple fractures-dentinogenesis imperfecta-skeletal dysplasia",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Wormian bone-multiple fractures-dentinogenesis imperfecta-skeletal dysplasia syndrome",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "polysomy of X chromosome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Sulfamethazine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Sulfadimidine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "AIDS-related disorder",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Avibactam",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Avibactam",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "6-ethyl-5-[(2S)-1-(3-methoxypropyl)-2-phenyl-1,2,3,4-tetrahydroquinolin-7-yl]pyrimidine-2,4-diamine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "6-ethyl-5-[(2S)-1-(3-methoxypropyl)-2-phenyl-1,2,3,4-tetrahydroquinolin-7-yl]pyrimidine-2,4-diamine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Cinepazide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Cinepazide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "childhood-onset progressive contractures-limb-girdle weakness-muscle dystrophy syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "sarcoma of cervix uteri",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "neuroendocrine tumor with other location",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "carcinoid heart disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "E-6005",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "E-6005",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "lipoprotein types--Lt system",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "skin sarcoma",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Skin sarcoma",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "optic tract astrocytoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "split foot, unilateral",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "intrahepatic bile duct cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "bile duct carcinoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "S-Methylcysteine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "S-Methylcysteine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Cupric Chloride",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Copper(II) chloride",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "hyper-IgM syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Magnesium Aluminum Silicate",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "infantile digital fibromatosis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Williams-Campbell syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Summitt syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "PURA-related severe neonatal hypotonia-seizures-encephalopathy syndrome due to a point mutation",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "refractory precursor T-lymphoblastic lymphoma/leukemia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "acute urate nephropathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "FRAXE intellectual disability",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "uveal disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "partial trisomy/tetrasomy of the short arm of chromosome 18",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hypotrichosis simplex of the scalp",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "hamartoma, Precalcaneal congenital fibrolipomatous",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "vitamin K-antagonist embryofetopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "focal or multifocal malformations in neuronal migration",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Asperger syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "acromesomelic dysplasia, Hunter-Thompson type",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "GDF5",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Dandy-Walker malformation-postaxial polydactyly syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "T-B+ severe combined immunodeficiency due to CD45 deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "ovarian neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "bilateral parasagittal parieto-occipital polymicrogyria",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "cognitive impairment with or without cerebellar ataxia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "combined immunodeficiency due to MALT1 deficiency",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Salicylhydroxamic Acid",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Salicylhydroxamic acid",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "(3R)-3-(FLUOROMETHYL)-N-(3,3,3-TRIFLUOROPROPYL)-1,2,3,4-TETRAHYDROISOQUINOLINE-7-SULFONAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "(3R)-3-(FLUOROMETHYL)-N-(3,3,3-TRIFLUOROPROPYL)-1,2,3,4-TETRAHYDROISOQUINOLINE-7-SULFONAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "warty dyskeratoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Zinc oxide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Zinc oxide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "poikiloderma with neutropenia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "N-({(2S)-1-[(3R)-3-AMINO-4-(2-FLUOROPHENYL)BUTANOYL]PYRROLIDIN-2-YL}METHYL)BENZAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-({(2S)-1-[(3R)-3-AMINO-4-(2-FLUOROPHENYL)BUTANOYL]PYRROLIDIN-2-YL}METHYL)BENZAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "daentl towsend Siegel syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "autoimmune retinopathy",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Autoimmune retinopathy",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "ECHS1-related paroxysmal dyskinesia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "granulomatous disease, chronic, autosomal dominant type",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "1-3 Sugar Ring of Pentamannosyl 6-Phosphate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "1-3 Sugar Ring of Pentamannosyl 6-Phosphate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Sodium bicarbonate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Sodium bicarbonate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Labetuzumab govitecan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Labetuzumab govitecan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "bronchiectasis oligospermia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "gonadoblastoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "amenorrhea-galactorrhea syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "levocardia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "premature menopause",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "4q25 proximal deletion syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "marginal papular palmoplantar keratoderma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "female stress incontinence",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "classic galactosemia",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Phenmetrazine",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Phenmetrazine",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Vonoprazan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Vonoprazan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "MMEP syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Potassium hydroxide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Potassium hydroxide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "karyomegalic interstitial nephritis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "4-{4-[2-(1A,7A-DIMETHYL-4-OXY-OCTAHYDRO-1-OXA-4-AZA-CYCLOPROPA[A]NAPHTHALEN-4-YL) -ACETYLAMINO]-PHENYLCARBAMOYL}-BUTYRIC ACID",
+    "primekg_type": "drug",
+    "matched": false
+  },
+  {
+    "primekg_name": "lethal left ventricular non-compaction-seizures-hypotonia-cataract-developmental delay syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Semaglutide",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Semaglutide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "shoulder and girdle defects-familial intellectual disability syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Fontolizumab",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Fontolizumab",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "polymicrogyria, bilateral perisylvian, X-linked",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Fosamprenavir",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Fosamprenavir",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Lifitegrast",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Lifitegrast",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "SCN4A-related myopathy, autosomal recessive",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "infantile cerebellar-retinal degeneration",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "B-cell immunodeficiency, distal limb anomalies, and urogenital malformations",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "METHYL N-({(2S,3S)-3-[(PROPYLAMINO)CARBONYL]OXIRAN-2-YL}CARBONYL)-L-ISOLEUCYL-L-PROLINATE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "METHYL N-({(2S,3S)-3-[(PROPYLAMINO)CARBONYL]OXIRAN-2-YL}CARBONYL)-L-ISOLEUCYL-L-PROLINATE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "liver angiosarcoma",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Trichomonas cystitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "sweat gland cancer",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Sparsentan",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Sparsentan",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Nintedanib",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Nintedanib",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "REM sleep behavior disorder",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "REM Sleep Behavior Disorder Screening Questionnaire",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "orthostatic hypotensive disorder, Streeten type",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "adenoviridae infectious disease",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "papillary epithelial neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "infectious meningitis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "chromosome 18q deletion syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Alpha-D-Glucose-1-Phosphate-6-Vanadate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Alpha-D-Glucose-1-Phosphate-6-Vanadate",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Balaglitazone",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "(RS)-balaglitazone",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "blepharophimosis, ptosis, and epicanthus inversus syndrome",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "colon carcinoma",
+    "primekg_type": "disease",
+    "matched": true,
+    "google_name": "Matriptase",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Tetraethylammonium",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Tetraethylammonium bromide",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "N-[(2R,3S)-3-AMINO-2-HYDROXY-4-PHENYLBUTYL]NAPHTHALENE-2-SULFONAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-[(2R,3S)-3-AMINO-2-HYDROXY-4-PHENYLBUTYL]NAPHTHALENE-2-SULFONAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "penile/testicular agenesis",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "pleural neoplasm",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Metribolone",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Metribolone",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "hypertensive encephalopathy",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "tick-borne relapsing fever",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "duodenogastric reflux",
+    "primekg_type": "disease",
+    "matched": false
+  },
+  {
+    "primekg_name": "Filgotinib",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Filgotinib",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "N-[(1S)-1-{1-[(1R,3E)-1-ACETYLPENT-3-EN-1-YL]-1H-1,2,3-TRIAZOL-4-YL}-1,2-DIMETHYLPROPYL]BENZAMIDE",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "N-[(1S)-1-{1-[(1R,3E)-1-ACETYLPENT-3-EN-1-YL]-1H-1,2,3-TRIAZOL-4-YL}-1,2-DIMETHYLPROPYL]BENZAMIDE",
+    "google_types": [
+      "Thing"
+    ]
+  },
+  {
+    "primekg_name": "Choline alfoscerate",
+    "primekg_type": "drug",
+    "matched": true,
+    "google_name": "Glycerophosphorylcholine",
+    "google_types": [
+      "Thing"
+    ]
+  }
+]
